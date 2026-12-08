@@ -1,0 +1,13 @@
+id,date,amount,category,payment_mode,description
+1,2026-12-01,120,Food,UPI,College lunch
+2,2026-12-02,45,Travel,Cash,Bus fare
+3,2026-12-03,350,Books,UPI,Programming notebook
+4,2026-12-04,180,Food,Card,Dinner
+5,2026-12-05,2500,Hostel/Rent,UPI,Monthly hostel contribution
+6,2026-12-06,60,Travel,Cash,Auto fare
+7,2026-12-07,90,Misc,UPI,Personal items
+8,2026-12-08,140,Food,UPI,Snacks and lunch
+9,2026-12-09,75,Travel,UPI,Bus pass top-up
+10,2026-12-10,220,Books,Card,Reference book
+11,2026-12-11,160,Food,Cash,Dinner
+12,2026-12-12,110,Misc,UPI,Stationery
